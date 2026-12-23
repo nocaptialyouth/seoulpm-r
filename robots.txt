@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://seoulpm-r.vercel.app/sitemap.xml
