@@ -14,6 +14,10 @@
 
 ## 페이지
 
+- [회복기 지정병원 11곳](https://seoulpm-r.vercel.app/designated.html)
+- [자치구별 기관](https://seoulpm-r.vercel.app/guide-districts.html)
+- [공공 지원 안내](https://seoulpm-r.vercel.app/support.html)
+- [자료 확인 방법](https://seoulpm-r.vercel.app/method.html)
 - [기관 검색 (첫 화면)](https://seoulpm-r.vercel.app/)
 - [서비스 소개](https://seoulpm-r.vercel.app/about.html)
 - [개인정보처리방침](https://seoulpm-r.vercel.app/privacy.html)
